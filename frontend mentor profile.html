@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Card</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #141414;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .card {
+      background-color: #1f1f1f;
+      width: 90%;
+      max-width: 340px;
+      padding: 30px 20px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+    }
+
+    .profile-img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #fff;
+      margin-bottom: 20px;
+    }
+
+    .name {
+      color: white;
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .location {
+      color: #c4ff4d;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .bio {
+      color: #cccccc;
+      font-size: 13px;
+      margin-bottom: 25px;
+    }
+
+    .button-link {
+      display: block;
+      width: 100%;
+      margin: 7px 0;
+      padding: 12px;
+      border-radius: 10px;
+      text-decoration: none;
+      text-align: center;
+      font-size: 14px;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+
+    .github {
+      background-color: #333;
+      color: white;
+    }
+
+    .github:hover {
+      background-color: #b0eb3d;
+    }
+
+    .other {
+      background-color: #333;
+      color: white;
+    }
+
+    .other:hover {
+      background-color: #b0eb3d;
+    }
+
+    @media (max-width: 400px) {
+      .card {
+        padding: 20px 15px;
+      }
+
+      .profile-img {
+        width: 80px;
+        height: 80px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <img src="AVESTAA.jpg" alt="Profile" class="profile-img">
+    <div class="name">Avesta Zareie</div>
+    <div class="location">kermanshah , Iran</div>
+    <div class="bio">"HTML,CSS developer"</div>
+
+    <a href="https://github.com/Avesta146" target="_blank" class="button-link github">GitHub</a>
+    <a href="https://frontendmentor.io/profile/Avesta146" target="_blank" class="button-link other">Frontend Mentor</a>
+    <a href="https://www.linkedin.com/in/avesta-zareie-0a32a2378?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="button-link other">LinkedIn</a>
+    <a href="https://x.com/z34302?s=09" target="_blank" class="button-link other">X</a>
+    <a href="https://instagram.com/" target="_blank" class="button-link other">Instagram</a>
+  </div>
+
+</body>
+</html>
